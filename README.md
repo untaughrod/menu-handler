@@ -91,7 +91,11 @@ You can easily install this via the BRAT plugin by adding this repository's URL.
 
 ## Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page] if you want to contribute.
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/untaughrod/menu-handler/issues) if you want to contribute.
+
+## Support
+
+Found a bug or have an idea? Open an issue on this repo's [Issues page](https://github.com/untaughrod/menu-handler/issues). For anything else, email [support@untaughrod.com](mailto:support@untaughrod.com).
 
 ## License
 
